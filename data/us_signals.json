@@ -36,11 +36,11 @@
       "source": "已有标普500真实月度ERP十年分位"
     },
     "vix": {
-      "value": 18.38,
+      "value": 18.46,
       "unit": "",
-      "score": 3.78,
+      "score": 3.85,
       "weight": 15,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "Cboe VIX daily close"
     },
     "rsi": {
@@ -52,13 +52,13 @@
       "source": "Yahoo Finance ^GSPC · Wilder RSI(14)"
     },
     "breadth": {
-      "value": 64.14,
+      "value": 64.34,
       "unit": "%",
-      "score": 2.76,
+      "score": 2.7,
       "weight": 15,
       "date": "2026-12-03",
       "source": "DeanFinancials GitHub · S&P500当前成分股50日均线上方占比",
-      "change5": 4.86
+      "change5": 5.06
     },
     "credit": {
       "value": 3.48,
