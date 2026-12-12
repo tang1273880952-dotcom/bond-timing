@@ -8,8 +8,8 @@
   "asof": "2026-12-11",
   "riskDataIncomplete": false,
   "missingIndicators": [],
-  "action": "等待 / 持有观察",
-  "tone": "neutral",
+  "action": "减仓风险观察",
+  "tone": "rich",
   "confirmed": 0,
   "confirmations": [
     {
@@ -36,53 +36,53 @@
       "source": "已有标普500真实月度ERP十年分位"
     },
     "vix": {
-      "value": 26.23,
+      "value": 23.25,
       "unit": "",
-      "score": 8.74,
+      "score": 6.95,
       "weight": 15,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "Cboe VIX daily close"
     },
     "rsi": {
-      "value": 37.28,
+      "value": 36.72,
       "unit": "",
-      "score": 10.81,
+      "score": 10.98,
       "weight": 15,
       "date": "2026-12-11",
       "source": "Yahoo Finance ^GSPC · Wilder RSI(14)"
     },
     "breadth": {
-      "value": 44.93,
+      "value": 41.55,
       "unit": "%",
-      "score": 8.52,
+      "score": 9.54,
       "weight": 15,
       "date": "2026-12-11",
       "source": "DeanFinancials GitHub · S&P500当前成分股50日均线上方占比",
-      "change5": -20.08
+      "change5": -23.46
     },
     "credit": {
-      "value": 3.65,
+      "value": 3.76,
       "unit": "%",
-      "score": 9.8,
+      "score": 9.92,
       "weight": 15,
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "FRED BAMLH0A0HYM2 · ICE BofA，经公开GitHub缓存",
-      "change5": 0.17,
-      "change20": 0.35
+      "change5": 0.28,
+      "change20": 0.56
     },
     "trend": {
-      "value": 7075.85,
+      "value": 7066.17,
       "unit": "点",
       "score": 0.0,
       "weight": 10,
       "date": "2026-12-11",
       "source": "Yahoo Finance ^GSPC · MA50/MA200",
-      "ma20": 7268.03,
-      "ma50": 7509.87,
-      "ma200": 7374.1
+      "ma20": 7267.54,
+      "ma50": 7509.68,
+      "ma200": 7374.05
     }
   },
-  "latestPrice": 7075.85,
+  "latestPrice": 7066.17,
   "priceHistory": [
     [
       "2025-12-01",
@@ -1122,7 +1122,7 @@
     ],
     [
       "2026-12-11",
-      7075.85
+      7066.17
     ]
   ],
   "method": "六因子预设权重30/15/15/15/15/10；采用真实S&P500当前成分股的50日均线广度，历史有成分变动偏差，不用于严格回测；高收益债OAS为真实ICE BofA数据经FRED公开缓存。任何来源缺失不计分并标注覆盖率，信用利差缺失停用买入信号；买卖规则未经回测。ERP为月度，其他日度。",
