@@ -1,11 +1,11 @@
 {
   "valid": true,
   "mode": "sp500-signals-v1",
-  "score": 41,
+  "score": 45,
   "coveredWeight": 100,
   "missingWeight": 0,
   "complete": true,
-  "asof": "2026-12-11",
+  "asof": "2026-12-15",
   "riskDataIncomplete": false,
   "missingIndicators": [],
   "action": "减仓风险观察",
@@ -36,62 +36,54 @@
       "source": "已有标普500真实月度ERP十年分位"
     },
     "vix": {
-      "value": 23.25,
+      "value": 24.61,
       "unit": "",
-      "score": 6.95,
+      "score": 7.77,
       "weight": 15,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "Cboe VIX daily close"
     },
     "rsi": {
-      "value": 36.72,
+      "value": 32.71,
       "unit": "",
-      "score": 10.98,
+      "score": 12.19,
       "weight": 15,
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "source": "Yahoo Finance ^GSPC · Wilder RSI(14)"
     },
     "breadth": {
-      "value": 41.55,
+      "value": 30.02,
       "unit": "%",
-      "score": 9.54,
+      "score": 12.0,
       "weight": 15,
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "source": "DeanFinancials GitHub · S&P500当前成分股50日均线上方占比",
-      "change5": -23.46
+      "change5": -30.81
     },
     "credit": {
-      "value": 3.76,
+      "value": 3.8,
       "unit": "%",
-      "score": 9.92,
+      "score": 10.0,
       "weight": 15,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "FRED BAMLH0A0HYM2 · ICE BofA，经公开GitHub缓存",
-      "change5": 0.28,
-      "change20": 0.56
+      "change5": 0.25,
+      "change20": 0.57
     },
     "trend": {
-      "value": 7066.17,
+      "value": 6946.15,
       "unit": "点",
       "score": 0.0,
       "weight": 10,
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "source": "Yahoo Finance ^GSPC · MA50/MA200",
-      "ma20": 7267.54,
-      "ma50": 7509.68,
-      "ma200": 7374.05
+      "ma20": 7215.17,
+      "ma50": 7478.36,
+      "ma200": 7374.9
     }
   },
-  "latestPrice": 7066.17,
+  "latestPrice": 6946.15,
   "priceHistory": [
-    [
-      "2025-12-01",
-      6812.63
-    ],
-    [
-      "2025-12-02",
-      6829.37
-    ],
     [
       "2025-12-03",
       6849.72
@@ -1123,6 +1115,14 @@
     [
       "2026-12-11",
       7066.17
+    ],
+    [
+      "2026-12-14",
+      6984.58
+    ],
+    [
+      "2026-12-15",
+      6946.15
     ]
   ],
   "method": "六因子预设权重30/15/15/15/15/10；采用真实S&P500当前成分股的50日均线广度，历史有成分变动偏差，不用于严格回测；高收益债OAS为真实ICE BofA数据经FRED公开缓存。任何来源缺失不计分并标注覆盖率，信用利差缺失停用买入信号；买卖规则未经回测。ERP为月度，其他日度。",
