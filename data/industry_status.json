@@ -1,8 +1,9 @@
 {
-  "attemptAt": "2026-12-15T16:42:07.255726+08:00",
+  "attemptAt": "2026-12-16T13:03:07.647926+08:00",
   "success": false,
   "usableCount": 7,
   "errors": {
+    "399975": "Cannot merge truncated PB: fewer than 3 matching dates",
     "399998": "PB value or date absent from published page",
     "399986": "PB value or date absent from published page"
   }
