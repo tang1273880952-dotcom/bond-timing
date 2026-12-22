@@ -1,16 +1,16 @@
 {
   "valid": true,
   "mode": "sp500-signals-v1",
-  "score": 30,
+  "score": 34,
   "coveredWeight": 100,
   "missingWeight": 0,
   "complete": true,
-  "asof": "2026-12-18",
+  "asof": "2026-12-21",
   "riskDataIncomplete": false,
   "missingIndicators": [],
   "action": "等待 / 持有观察",
   "tone": "neutral",
-  "confirmed": 2,
+  "confirmed": 3,
   "confirmations": [
     {
       "name": "RSI超卖后回升",
@@ -22,7 +22,7 @@
     },
     {
       "name": "信用利差5日收窄≥0.05百分点",
-      "met": false
+      "met": true
     }
   ],
   "riskVeto": false,
@@ -36,58 +36,54 @@
       "source": "已有标普500真实月度ERP十年分位"
     },
     "vix": {
-      "value": 17.39,
+      "value": 17.0,
       "unit": "",
-      "score": 3.04,
+      "score": 2.75,
       "weight": 15,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "Cboe VIX daily close"
     },
     "rsi": {
-      "value": 51.96,
+      "value": 53.85,
       "unit": "",
-      "score": 5.41,
+      "score": 4.84,
       "weight": 15,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "Yahoo Finance ^GSPC · Wilder RSI(14)"
     },
     "breadth": {
-      "value": 43.14,
+      "value": 42.54,
       "unit": "%",
-      "score": 9.06,
+      "score": 9.24,
       "weight": 15,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "DeanFinancials GitHub · S&P500当前成分股50日均线上方占比",
-      "change5": 1.39
+      "change5": 5.76
     },
     "credit": {
-      "value": 3.71,
+      "value": 3.65,
       "unit": "%",
-      "score": 9.64,
+      "score": 13.57,
       "weight": 15,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "FRED BAMLH0A0HYM2 · ICE BofA，经公开GitHub缓存",
-      "change5": -0.05,
-      "change20": 0.19
+      "change5": -0.15,
+      "change20": -0.11
     },
     "trend": {
-      "value": 7301.33,
+      "value": 7349.16,
       "unit": "点",
       "score": 0.0,
       "weight": 10,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "Yahoo Finance ^GSPC · MA50/MA200",
-      "ma20": 7194.13,
-      "ma50": 7439.02,
-      "ma200": 7379.41
+      "ma20": 7216.07,
+      "ma50": 7429.77,
+      "ma200": 7382.46
     }
   },
-  "latestPrice": 7301.33,
+  "latestPrice": 7349.16,
   "priceHistory": [
-    [
-      "2025-12-08",
-      6846.51
-    ],
     [
       "2025-12-09",
       6840.51
@@ -1123,6 +1119,10 @@
     [
       "2026-12-18",
       7301.33
+    ],
+    [
+      "2026-12-21",
+      7349.16
     ]
   ],
   "method": "六因子预设权重30/15/15/15/15/10；采用真实S&P500当前成分股的50日均线广度，历史有成分变动偏差，不用于严格回测；高收益债OAS为真实ICE BofA数据经FRED公开缓存。任何来源缺失不计分并标注覆盖率，信用利差缺失停用买入信号；买卖规则未经回测。ERP为月度，其他日度。",
