@@ -1,5 +1,8 @@
 {
-  "attemptAt": "2026-12-23T14:25:08.917599+08:00",
-  "success": false,
-  "error": "Daily source observation leads price or is too old"
+  "attemptAt": "2026-12-24T14:34:36.576475+08:00",
+  "success": true,
+  "date": "2026-12-23",
+  "coveredWeight": 100,
+  "partial": false,
+  "missingIndicators": []
 }
