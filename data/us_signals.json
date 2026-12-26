@@ -52,13 +52,13 @@
       "source": "Yahoo Finance ^GSPC · Wilder RSI(14)"
     },
     "breadth": {
-      "value": 54.67,
+      "value": 54.87,
       "unit": "%",
-      "score": 5.6,
+      "score": 5.54,
       "weight": 15,
       "date": "2026-12-24",
       "source": "DeanFinancials GitHub · S&P500当前成分股50日均线上方占比",
-      "change5": 18.09
+      "change5": 18.29
     },
     "credit": {
       "value": 3.55,
