@@ -1,20 +1,20 @@
 {
   "valid": true,
   "mode": "sp500-signals-v1",
-  "score": 37,
+  "score": 38,
   "coveredWeight": 100,
   "missingWeight": 0,
   "complete": true,
-  "asof": "2026-12-24",
+  "asof": "2026-12-28",
   "riskDataIncomplete": false,
   "missingIndicators": [],
   "action": "等待 / 持有观察",
   "tone": "neutral",
-  "confirmed": 3,
+  "confirmed": 2,
   "confirmations": [
     {
       "name": "RSI超卖后回升",
-      "met": true
+      "met": false
     },
     {
       "name": "价格站上MA20且近5日走强",
@@ -36,58 +36,54 @@
       "source": "已有标普500真实月度ERP十年分位"
     },
     "vix": {
-      "value": 14.82,
+      "value": 15.43,
       "unit": "",
-      "score": 1.41,
+      "score": 1.71,
       "weight": 15,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "Cboe VIX daily close"
     },
     "rsi": {
-      "value": 57.07,
+      "value": 56.41,
       "unit": "",
-      "score": 3.88,
+      "score": 4.08,
       "weight": 15,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "Yahoo Finance ^GSPC · Wilder RSI(14)"
     },
     "breadth": {
-      "value": 54.87,
+      "value": 53.88,
       "unit": "%",
-      "score": 5.54,
+      "score": 5.84,
       "weight": 15,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "DeanFinancials GitHub · S&P500当前成分股50日均线上方占比",
-      "change5": 18.29
+      "change5": 10.54
     },
     "credit": {
-      "value": 3.55,
+      "value": 3.53,
       "unit": "%",
-      "score": 13.25,
+      "score": 13.17,
       "weight": 15,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "FRED BAMLH0A0HYM2 · ICE BofA，经公开GitHub缓存",
-      "change5": -0.34,
-      "change20": -0.22
+      "change5": -0.18,
+      "change20": -0.24
     },
     "trend": {
-      "value": 7430.93,
+      "value": 7418.97,
       "unit": "点",
       "score": 10.0,
       "weight": 10,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "Yahoo Finance ^GSPC · MA50/MA200",
-      "ma20": 7241.39,
-      "ma50": 7405.69,
-      "ma200": 7391.33
+      "ma20": 7247.46,
+      "ma50": 7399.19,
+      "ma200": 7395.06
     }
   },
-  "latestPrice": 7430.93,
+  "latestPrice": 7418.97,
   "priceHistory": [
-    [
-      "2025-12-12",
-      6827.41
-    ],
     [
       "2025-12-15",
       6816.51
@@ -1123,6 +1119,10 @@
     [
       "2026-12-24",
       7430.93
+    ],
+    [
+      "2026-12-28",
+      7418.97
     ]
   ],
   "method": "六因子预设权重30/15/15/15/15/10；采用真实S&P500当前成分股的50日均线广度，历史有成分变动偏差，不用于严格回测；高收益债OAS为真实ICE BofA数据经FRED公开缓存。任何来源缺失不计分并标注覆盖率，信用利差缺失停用买入信号；买卖规则未经回测。ERP为月度，其他日度。",
