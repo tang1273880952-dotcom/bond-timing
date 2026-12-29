@@ -1,5 +1,5 @@
 {
-  "attemptAt": "2026-12-29T07:36:26.292833+08:00",
-  "success": true,
-  "dataDate": "2026-12-28"
+  "attemptAt": "2026-12-30T05:00:55.810767+08:00",
+  "success": false,
+  "error": "API Error: legulegu 请求失败，请确认该站点在当前网络下可正常访问：504 Server Error: Gateway Time-out for url: https://legulegu.com/stockdata/zz500-ttm-lyr (Status code: 504)"
 }
