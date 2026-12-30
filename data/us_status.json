@@ -1,5 +1,5 @@
 {
-  "attemptAt": "2026-12-29T15:33:59.289937+08:00",
+  "attemptAt": "2026-12-30T15:00:41.708513+08:00",
   "success": false,
   "error": "HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /s-p-500-pe-ratio/table/by-month (Caused by NewConnectionError(\"HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
 }
